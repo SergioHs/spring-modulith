@@ -20,19 +20,15 @@
                         .st0 {
                             fill: #e4457d
                         }
-
                         .st1 {
                             fill: #2bb7e0
                         }
-
                         .st2 {
                             fill: #6ec829
                         }
-
                         .st3 {
                             fill: #ffc600
                         }
-
                         .st4 {
                             fill: #ff6c2c
                         }
